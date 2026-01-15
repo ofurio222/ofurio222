@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人首頁</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column; 
+            justify-content: flex-start;
+            align-items: center;             
+            padding-top: 25vh;             
+            background-image: url('pic.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .intro-text {
+            color: #fff;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            margin-bottom: 40px;
+            text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .menu-container {
+            display: flex;
+            gap: 60px; 
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            width: 200px;
+            height: 200px;
+            
+            background-color: rgba(255, 255, 255, 0.95);
+            color: #666;
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+            color: #333;
+            background-color: #fff;
+        }
+
+        @media screen and (max-width: 800px) {
+            body {
+                background-image: url('pic_ph.png');
+                padding-top: 20vh;
+            }
+
+            .intro-text {
+                font-size: 20px;
+                margin-bottom: 30px;
+                letter-spacing: 1.5px;
+            }
+
+            .menu-container {
+                gap: 25px; 
+            }
+
+            .btn {
+                width: 130px;
+                height: 130px;
+                font-size: 23px;
+                letter-spacing: 0;
+            }
+        }
+
+        @media screen and (max-width: 400px) {
+            .btn {
+                width: 80px;
+                height: 80px;
+                font-size: 16px;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu-container">
+        <a href="about.html" class="btn">關於我</a>
+        <a href="portfolio.html" class="btn">個人作品</a>
+        <a href="related.html" class="btn">相關作品</a>
+    </div>
+    <br><br>
+    <div class="intro-text">
+        保底可以睡14小時，我有網癮
+    </div>
+
+</body>
+</html>

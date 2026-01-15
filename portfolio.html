@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人作品</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            min-height: 100%; 
+            width: 100%;
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column; 
+            justify-content: flex-start;
+            align-items: center; 
+            
+            padding-top: 5vh;
+            padding-bottom: 5vh;
+            
+            background-image: url('pic.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            width: 90%;
+            max-width: 1200px;
+            margin-bottom: 50px;
+        }
+
+        .work-card {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .work-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .work-img {
+            width: 100%;
+            height: auto;
+            object-fit: cover;
+            margin-bottom: 15px;
+        }
+
+        .work-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #555;
+            margin-top: 10px;
+            letter-spacing: 1px;
+        }
+
+        .menu-container {
+            display: flex;
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            width: 200px;
+            height: 200px;
+            
+            background-color: rgba(255, 255, 255, 0.95);
+            color: #666;
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+            color: #333;
+            background-color: #fff;
+        }
+
+        @media screen and (max-width: 800px) {
+            body {
+                background-image: url('pic_ph.png');
+                padding-top: 80px;
+            }
+
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+                width: 85%;
+            }
+
+            .work-title {
+                font-size: 18px;
+            }
+
+            .btn {
+                width: 130px;
+                height: 130px;
+                font-size: 23px;
+                letter-spacing: 0;
+            }
+        }
+
+        @media screen and (max-width: 400px) {
+            .portfolio-grid {
+                width: 90%;
+                gap: 20px;
+            }
+            
+            .btn {
+                width: 80px;
+                height: 80px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <a href="index.html" class="btn">首頁</a>
+    </div>
+    <br><br><br>
+    <div class="portfolio-grid">
+        
+        <div class="work-card">
+            <img src="蛇年蘋安_2025賀卡.PNG" alt="作品1" class="work-img">
+            <div class="work-title">蛇年蘋安_2025賀卡</div>
+        </div>
+
+        <div class="work-card">
+            <img src="天使惡魔_日本VTB的同人創作.png" alt="作品2" class="work-img">
+            <div class="work-title">天使惡魔_日本VTB的同人創作</div>
+        </div>
+        <div class="work-card">
+            <img src="桑葚_明日方舟角色因為我愛玩.PNG" alt="作品3" class="work-img">
+            <div class="work-title">桑葚_明日方舟角色因為我愛玩</div>
+        </div>
+
+        <div class="work-card">
+            <img src="佐伯一徹_他也有網癮.png" alt="作品4" class="work-img">
+            <div class="work-title">佐伯一徹_他也有網癮</div>
+        </div>
+
+
+    </div>
+
+
+
+</body>
+</html>

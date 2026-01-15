@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>關於我</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            font-family: "Microsoft JhengHei", "Heiti TC", sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column; 
+            justify-content: center;
+            align-items: center; 
+            background-image: url('pic.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        .content-container {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+            text-align: center;
+            max-width: 600px;
+            width: 90%;
+            margin-bottom: 40px;
+            color: #444;
+            border-radius: 2%;
+        }
+
+        .profile-img {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            margin-bottom: 30px;
+        }
+
+        .info-text p {
+            font-size: 20px;
+            line-height: 1.8;
+            margin: 15px 0;
+            letter-spacing: 1.5px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .menu-container {
+            display: flex;
+        }
+
+        .btn {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 200px;
+            height: 200px;            
+            background-color: rgba(255, 255, 255, 0.95);
+            color: #666;
+            text-decoration: none;
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+            color: #333;
+            background-color: #fff;
+        }
+
+        @media screen and (max-width: 800px) {
+            body {
+                background-image: url('pic_ph.png');
+                justify-content: flex-start;
+                padding-top: 10vh;
+                padding-bottom: 5vh;
+                height: auto;
+                min-height: 100%;
+            }
+
+            .content-container {
+                padding: 30px 20px;
+                width: 85%;
+                margin-bottom: 30px;
+            }
+
+            .profile-img {
+                width: 160px;
+                height: 160px;
+                margin-bottom: 20px;
+            }
+
+            .info-text p {
+                font-size: 16px;
+                line-height: 1.6;
+                margin: 10px 0;
+                letter-spacing: 1px;
+            }
+
+            .btn {
+                width: 130px;
+                height: 130px;
+                font-size: 23px;
+                letter-spacing: 0;
+            }
+        }
+
+        @media screen and (max-width: 400px) {
+            .content-container {
+                width: 92%;
+                padding: 25px 15px;
+            }
+            
+            .profile-img {
+                width: 130px;
+                height: 130px;
+            }
+
+             .info-text p {
+                font-size: 15px;
+            }
+
+            .btn {
+                width: 80px;
+                height: 80px;
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="menu-container">
+        <a href="index.html" class="btn">首頁</a>
+    </div>
+    <br><br><br>
+    <div class="content-container">
+        <img src="關於我.PNG" alt="關於我" class="profile-img">
+        
+        <div class="info-text">
+            <p>保底可以睡14小時，我有網癮</p>
+            <p>可以自己吃半斤生鮭魚 不能加美乃滋</p>
+            <p>南應大學生 不一定每日打卡 英雄會遲到但不會缺席</p>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
